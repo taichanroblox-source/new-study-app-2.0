@@ -1,9 +1,8 @@
 {
-  "regions": ["hnd1"],
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "/api/proxy?path=$1"
+      "destination": "https://wild-truth-ea5c.taichan-roblox.workers.dev/$1"
     }
   ]
 }
